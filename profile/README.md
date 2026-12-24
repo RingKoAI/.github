@@ -1,10 +1,17 @@
-<h1 align="center">RingKoAI (铃可AI)</h1>
+<div align="center">
+  <h1>RingKoAI (铃可AI)</h1>
+  <p><b>开源 AI 与底层基础设施研究 · Open-source AI & Infrastructure Research</b></p>
+</div>
 
-**开源 AI 与软件工程基础设施 · Open-source AI & Software Engineering Infrastructure**
+我们通过开源项目聚焦三个方向的探索：
+- **Agent 工作流环境**：构建便于 Agent 使用、协作与自主演进的工具链与运行环境。
+- **底层推理基础设施**：研究高效、可控的人工智能底层推理架构与实现。
+- **以人为本的意图理解**：探索更能准确理解人类真实需求与意图的 AI 系统。
 
-RingKoAI 致力于通过开源项目探索 AI 与软件工程的结合，分享代码理解、Agent 工具链与底层开发实践。
-
-RingKoAI explores the intersection of AI and software engineering through open-source projects, sharing tools for code understanding, agent development, and engineering practices.
+We focus on three areas through open-source projects:
+- **Agent Workflow Environments**: Building tooling and environments designed for agents to operate, collaborate, and evolve.
+- **Inference Infrastructure**: Researching efficient and reliable underlying AI inference systems.
+- **Human-Intent Understanding**: Exploring AI systems that better grasp real human needs and intent.
 
 ## 项目 · Projects
 
